@@ -1,0 +1,294 @@
+
+/* ============================
+            ALGEMENE ELEMENTS R
+============================ */ 
+html, body {
+    height: 100%; /* Pas deze niet aan of verander het ID van de index.html DAMIEN */
+    display: flex; /* Pas deze niet aan of verander het ID van de index.html DAMIEN */
+    flex-direction: column; /* Pas deze niet aan of verander het ID van de index.html DAMIEN */
+}
+
+footer {
+    background: #B4C5E4;
+    margin-top: auto; 
+    border-top: 1vw solid #3066BE;
+    color: white;
+    font-size: small;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 1vw;
+}
+
+/* Class omdat dit 3x wordt gebruikt op de website. 
+    voor future refrence ook graag in comments erbij zetten wat het doet als het nog niet is uitgelegd of als je het net hebt geleerd. 
+    */ 
+.footer-content {
+    flex: 1;
+    margin-top: 1.2vw;
+}
+
+
+#footer-logo img {
+    width: 5.5vw;
+    height: auto;
+}
+
+
+#copyright-claim{
+    color: white;
+    background: #B4C5E4;
+    display: flex;
+    justify-content: center;
+}
+
+/* ============================
+            DAMIEN (?)
+============================ */ 
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    color:  #3066BE;
+    padding-top: 10px;
+    text-align: center;
+    font-size: 60px;
+    font-family: "Arial Bold", sans-serif;
+}
+
+input {
+    background-color:  #B4C5E4;
+}
+
+textarea {
+    background-color:  #B4C5E4;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+    font-family: "Arial Bold", sans-serif;
+    background-color: #464646;
+}
+
+body.light-mode {
+    background-color: #ffffff;
+    color: #464646
+}
+
+body.dark-mode {
+    background-color: #464646;
+    color: #ffffff
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: px;
+    background-color: #3066BE;
+    width: 100%;
+    border-top: 1.2vw solid #3C3744;
+}
+
+.header_content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    height: 60px;
+}
+
+.nav {
+    display: flex;
+    padding-right: 200px;
+    column-gap: 40px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 1.5vw;
+}
+.nav_link:hover {
+    color: rgb(209, 242, 255);
+}
+
+
+#logo {
+    display: flex;
+    width: 6vw;
+    height: auto;
+}
+
+button.theme-toggle {
+    padding-right: 50px;
+    background: none;
+    border: none;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    height: 2px;
+    width: 27px;
+    background: #fff;
+    margin: 5px 0;
+    opacity: 0.8;
+}
+
+.nav--open {
+    transform: translate(0) !important;
+}
+
+/* ============================
+            RESPONSIVE D
+============================ */ 
+
+@media (max-width: 650px) {
+    .nav {
+        position: fixed;
+        top: 60px;
+        left: 0;
+        background-color: #3C3744;
+        width: 100%;
+        padding: 10px 0 25px;
+        transform: translateX(-100%);
+    }
+
+    .nav_list {
+        flex-direction: column;
+        align-items: center;
+        row-gap: 20px;
+    }
+
+    .nav_link {
+        font-size: 14px;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}
+
+/* ============================
+            CONTACT.HTML D
+============================ */ 
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: 100px auto;
+    padding-top: 100px;
+}
+
+
+/* ============================
+    BOXES, CONTAINERS - MERCH & GAME R
+============================ */ 
+
+#website-bar {
+    display: flex;
+    background-color: rgb(54, 54, 54);
+    height: 1vw;
+    width: 80vw; 
+    margin: 0 auto 2.5vw;  
+}
+#pagina-title {
+    width: 80vw;
+    margin: 0 auto;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;  
+    margin: 0 10vw;  
+}
+
+/* Main weghalen en in .box-container zetten */
+
+.box-container {
+    display: flex;
+    gap: 2vw; 
+    width: 100%;  
+    justify-content: center;  /* Zet het in het midden van de horizontale as AKA justifycontent = HOIRZONTAAL */
+    align-items: flex-start;  /* Zet het aan het begin van de verticale as AKA align items = VERTICAAL  */
+    margin: 0 10vw;  
+}
+
+.box {
+    width: 15vw;
+    height: 25vw;
+    background-color: lightblue; 
+    display: flex;
+    justify-content: center;
+
+    font-size: 1.5rem;
+    text-align: center;
+    border-radius: 1vw; 
+    box-shadow: 0 0.1vw 0.1vw rgb(78, 78, 78);
+}
+
+.games-box, .merch-box {
+    height: 25vw;
+    background-color: lightblue; 
+    display: flex;
+    justify-content: center;
+    font-size: 1.5rem;
+    text-align: center;
+    border-radius: 1vw; 
+    box-shadow: 0 0.1vw 0.1vw rgb(78, 78, 78);
+    background-size: 100% 100%;  
+    background-position: center; 
+    background-repeat: no-repeat; 
+}
+
+.games-box {
+    width: 15vw;
+}
+
+.merch-box {
+    width: 20vw; 
+}
+
+.gbox1 {background-image: url('../images/image1.jpg');}
+.gbox2 {background-image: url('../images/image2.png');}
+.gbox3 {background-image: url('../images/image3.png');}
+.gbox4 {background-image: url('../images/image4.png');}
+
+.mbox1 { background-image: url('../images/merch1.png'); }
+.mbox2 { background-image: url('../images/merch2.png'); }
+.mbox3 { background-image: url('../images/merch3.png'); }
+
+.filter-box {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2vw;
+    width: 15vw;  
+    height: 25vw;
+    background-color: #B4C5E4;  
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 0.5vw;
+
+}
+
+
+
+
